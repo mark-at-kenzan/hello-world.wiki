@@ -1,0 +1,4 @@
+[[target-test]]
+= Target Test
+
+This is a test for link targets. Did it work?
