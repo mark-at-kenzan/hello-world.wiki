@@ -1,7 +1,6 @@
 [[profiles]]
 = Profiles
 :sectnums:
-:icons: font
 
 Sometimes an application needs to behave differently depending on its context. For example, the application might need to use a different IP address or port number when running in a development environment compared to a production environment.
 
