@@ -7,7 +7,7 @@ image::https://github.com/mark-at-kenzan/hello-world/blob/master/property-server
 
 See https://github.com/mark-at-kenzan/hello-world/wiki/Link-Target-Test[this page^] for more information.
 
-<<Link-Target-Test#>>
+<<Link-Target-Test>>
 
 Sometimes an application needs to behave differently depending on its context. For example, the application might need to use a different IP address or port number when running in a development environment compared to a production environment.
 
