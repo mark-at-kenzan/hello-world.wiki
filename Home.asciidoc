@@ -7,6 +7,8 @@ image::https://github.com/mark-at-kenzan/hello-world/blob/master/property-server
 
 See https://github.com/mark-at-kenzan/hello-world/wiki/Link-Target-Test[this page^] for more information.
 
+<<Link-Target-Test#>>
+
 Sometimes an application needs to behave differently depending on its context. For example, the application might need to use a different IP address or port number when running in a development environment compared to a production environment.
 
 Spring Profiles offer a mechanism for switching configurations or altering how functionality is implemented at runtime. With profiles, you can indicate that parts of your application are available only in a particular context. When a profile is active, the parts of the application that are associated with the profile are available, while parts associated with non-active profiles are not available.
