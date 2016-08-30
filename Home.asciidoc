@@ -1,6 +1,7 @@
 [[profiles]]
 = Profiles
 :sectnums:
+:icons: font
 
 .A Test Image
 image::https://github.com/mark-at-kenzan/hello-world/blob/master/property-server-dashboard.png[A Test Image]
